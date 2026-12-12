@@ -1,5 +1,5 @@
 > [!CAUTION]
-> **INDEPENDENT RESEARCH — NO AFFILIATION OR ENDORSEMENT**
+> **INDEPENDENT RESEARCH - NO AFFILIATION OR ENDORSEMENT**
 >
 > This repository is an independent research project. It is **not affiliated with, associated with, authorised by, sponsored by, or endorsed by** Duskmend, its developers, publishers, distributors, owners, or any other third party mentioned in this repository, unless explicitly stated otherwise.
 >
