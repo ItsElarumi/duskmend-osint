@@ -11,6 +11,8 @@ All dates below are dates stated by sources or dates of maintainer review. Do no
 | 2026-12-11T22:09:11.0895169Z | Repeat maintainer-operated archive inspection using the revised report generator; results match E-007. | [E-007](../evidence/REGISTER.md); [archive inspection report](../reports/ARCHIVE-INSPECTION-2026-12-11.md) | Supported; repeat maintainer result, not independent verification |
 | 2026-12-12 | Third-party researcher reported non-executing static examination of `duskmend/duskmend.exe`; maintainer SHA-256 matched the same executable in the inspected ZIP. | [E-008](../evidence/REGISTER.md) | Researcher-reported examination; executable identity hash-matched by maintainer |
 
+| 2026-12-12 | Maintainer reviewed four participant-supplied Discord screenshots showing a claim of hacking, a question about opening an executable, and reports of possible account compromise. Recorded as unverified; no account compromise, executable execution, data access or causal link established. | [E-009](../evidence/REGISTER.md); [S-005](../sources/SOURCE-REGISTER.md); [preliminary screenshot review](../reports/DISCORD-ACCOUNT-COMPROMISE-OBSERVATIONS-2026-12-12.md) | User-supplied screenshots; not independently authenticated |
+
 ## Update policy
 
 Add entries only when a dated source or reproducible observation supports them. Distinguish publication date, event date, and date collected.
