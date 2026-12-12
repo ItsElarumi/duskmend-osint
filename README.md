@@ -1,3 +1,17 @@
+<div align="center">
+
+# DUSKMEND // PUBLIC-SOURCE INVESTIGATION
+
+**An independent, evidence-led investigation into the public distribution footprint of _Duskmend: Shadow and Light_.**
+
+[![Research](https://img.shields.io/badge/Research-Independent-7c3aed)](https://github.com/ItsElarumi/duskmend-osint)
+[![Evidence](https://img.shields.io/badge/Evidence-Source--led-2563eb)](evidence/REGISTER.md)
+[![Status](https://img.shields.io/badge/Status-Ongoing-f59e0b)](timeline/TIMELINE.md)
+
+Maintained by **[Elarumi](https://github.com/ItsElarumi)**
+
+</div>
+
 > [!CAUTION]
 > **INDEPENDENT RESEARCH - NO AFFILIATION OR ENDORSEMENT**
 >
@@ -13,86 +27,351 @@
 >
 > The maintainer makes no guarantee that the information is complete or error-free. Readers should exercise their own judgement and follow applicable laws when using this research.
 
-# DUSKMEND // Public-Source Investigation
+---
 
-**Maintained by:** Elarumi  
-**Project status:** Initial collection  
-**Repository visibility:** Public  
-**Last reviewed:** 2026-12-12
+## Contents
 
-A source-led review, with documented methods and limitations, of the publicly advertised *Duskmend: Shadow and Light* Windows Early Access build and its public distribution footprint.
+- [About this investigation](#about-this-investigation)
+- [Project status](#project-status)
+- [Investigation scope](#investigation-scope)
+- [Current findings](#current-findings)
+- [Archive inspection](#archive-inspection)
+- [Third-party executable examination](#third-party-executable-examination)
+- [Evidence and confidence](#evidence-and-confidence)
+- [Methodology](#methodology)
+- [Repository structure](#repository-structure)
+- [Reproduction and technical notes](#reproduction-and-technical-notes)
+- [Safety, privacy and responsible research](#safety-privacy-and-responsible-research)
+- [Corrections and contributions](#corrections-and-contributions)
+- [Sources and further reading](#sources-and-further-reading)
+- [Credits](#credits)
 
-> **Important:** This repository is not a malware verdict, a developer attribution report, or an accusation. A new domain, an unfamiliar download host, or a reputation warning is not proof of malicious activity. Findings are labelled by evidence strength and are updated when independently verifiable material becomes available.
+---
 
-## Scope
+## About this investigation
 
-- Public game announcements and official project pages.
-- Publicly advertised distribution links and their redirect destinations, when safely verifiable.
-- Domain registration and publicly available DNS/TLS/hosting observations.
-- Download provenance, archive structure, cryptographic hashes, and static file metadata.
-- Reproducible, non-invasive reputation checks and source cross-checking.
-- A dated record of claims, observations, limitations, and unresolved questions.
+This repository documents an independent review of the publicly advertised Windows Early Access distribution of **_Duskmend: Shadow and Light_**.
 
-## Out of scope
+The investigation focuses on publicly available project information, advertised distribution routes, domain-reputation observations, archive structure, cryptographic hashes, and third-party-reported static examination findings.
 
-- Identifying, locating, profiling, or exposing private individuals.
-- Private accounts, personal contact details, credentials, or non-public records.
-- Intrusive scanning, exploitation, bypassing access controls, or contacting systems without authorization.
-- Rehosting game binaries, copyrighted assets, or private material.
-- Declaring a file safe solely because an antivirus scan is clean, or malicious solely because a reputation service flags it.
+The objective is to establish a transparent record of:
 
-## Current high-level status
+- What has actually been observed.
+- Where each observation originated.
+- Which results have been reproduced.
+- Which claims remain unverified.
+- What questions remain unanswered.
 
-| Area | Current assessment |
+This is an evidence-led research project, not an attempt to establish guilt, identify private individuals, or make unsupported claims about a developer or product.
+
+## Project status
+
+| Detail | Current status |
 |---|---|
-| Public project identity | A public profile advertises *Duskmend: Shadow and Light* as a hand-drawn metroidvania with free Windows Early Access. |
-| Download destination | A shortened link is advertised; its final destination has not yet been independently confirmed in this project. |
-| Website reputation | A third-party report categorises the site as an Emerging Website and notes recent registration and limited independent reputation data. This is not proof of maliciousness. |
-| Local archive inspection | A maintainer-operated inspection recorded the archive SHA-256, 152 ZIP entries (146 files and 6 directories), and successful reads of all 146 file entries. It has not been independently reproduced. |
-| Launch/runtime behaviour | Not established. |
-| Redistribution permission | Not established. |
+| Project | Independent public-source investigation |
+| Subject | Duskmend: Shadow and Light |
+| Platform examined | Windows Early Access distribution |
+| Maintainer | Elarumi |
+| Repository visibility | Public |
+| Research status | Ongoing / preliminary |
+| Last reviewed | 2026-12-12 |
+| Latest evidence entry | E-008 |
 
-See [the evidence register](evidence/REGISTER.md), [the timeline](timeline/TIMELINE.md), and [the technical notes](technical/ARCHIVE-INSPECTION.md).
+**Current overall assessment:** The available information justifies continued cautious examination. It does not establish that the game is malicious, safe, or unsafe.
 
-## Evidence handling
+## Investigation scope
 
-Each item should include:
-1. A stable source URL and access date.
-2. The exact claim or observation supported.
-3. Whether it is first-party, third-party, or maintainer-provided.
-4. Limitations and alternative explanations.
-5. A confidence label: **Confirmed**, **Supported**, **Unverified**, **Contradicted**, or **Unknown**.
+### Included
 
-Do not silently upgrade an unverified lead into a fact. Preserve original reports and hashes when available. A SHA-256 hash identifies a particular file byte sequence; it does not establish authenticity, safety, or authorisation. Maintainer-generated results must not be described as independent verification. Avoid publishing personal data.
+- Public project announcements and publicly accessible project pages.
+- Publicly advertised distribution links and available redirect information.
+- Public domain registration and reputation observations.
+- Public DNS, TLS and hosting information where verifiable.
+- Download provenance and archive metadata.
+- Cryptographic hashes and static file metadata.
+- Third-party security reports, with source attribution.
+- Reproducible, non-invasive technical observations.
+- A dated record of evidence, limitations and unresolved questions.
 
-## Reproduction
+### Excluded
 
-The repository documents the methods and scripts used for local archive inspection. The results presented here were generated by the project maintainer and have not been independently reproduced. Third-party source observations are reported with their stated limitations; this project does not claim independent verification where source captures or independent reproduction are unavailable.
+- Identifying, locating or profiling private individuals.
+- Publishing private contact details, credentials or personal information.
+- Accessing private accounts or non-public records.
+- Intrusive scanning, exploitation or bypassing access controls.
+- Executing unknown downloaded software as an investigative shortcut.
+- Redistributing game binaries, copyrighted assets or private material.
+- Treating antivirus detections as definitive malware verdicts.
 
-The scripts in `scripts/` perform passive checks of files supplied by the operator. They do not execute inspected game binaries or modify inspected input files. They may create report files or other output artefacts. Review each script before running. Do not execute an untrusted game binary as part of this investigation.
+## Current findings
 
-## Disclaimer
+The following table summarises the current state of the investigation. It is not a final verdict.
 
-This is an unaffiliated research project. It is not affiliated with the game developer, any distribution platform, or any security vendor. Names and marks belong to their respective owners. No conclusion about intent, authorship, or maliciousness should be inferred beyond the evidence explicitly documented here.
+| Area | Current observation | Status |
+|---|---|---|
+| Public project identity | A public profile advertises a hand-drawn metroidvania and free Windows Early Access. | Supported |
+| Advertised download route | A shortened URL was publicly advertised. Its final destination has not been independently confirmed in this project. | Unverified |
+| Website reputation | A third-party report describes the domain as an Emerging Website and notes recent registration and limited reputation data. | Third-party observation |
+| Archive identity | The maintainer recorded the original archive's SHA-256. | Maintainer-observed |
+| Archive readability | 146 file entries were successfully read during the documented inspection. | Maintainer-observed |
+| Executable identity | The executable hash matched the hash supplied by a third-party researcher. | Hash-matched |
+| Executable analysis | Detailed static-analysis observations were supplied by a third party and have not yet been independently reproduced. | Third-party reported |
+| Runtime behaviour | No verified runtime assessment is available in this investigation. | Unknown |
+| Redistribution permission | No verified permission to redistribute the game or its assets has been established. | Unknown |
 
-## Contributions
+For the supporting records, see the [Evidence Register](evidence/REGISTER.md) and [Public Timeline](timeline/TIMELINE.md).
 
-Corrections should include a source URL, capture date, and a concise explanation. Do not submit private personal information, leaked data, credentials, or copyrighted game files.
+## Archive inspection
 
-## Reports, sources and tools
+A maintainer-operated, read-only inspection of the original Windows Early Access ZIP archive was documented on 2026-12-11.
 
-- [Initial findings](reports/INITIAL-FINDINGS.md)
-- [Archive inspection report](reports/ARCHIVE-INSPECTION-2026-12-11.md)
-- [Source register](sources/SOURCE-REGISTER.md)
-- [Archive inspection script](scripts/Get-ArchiveReport.ps1)
-- [SHA-256 file inventory script](scripts/hash-files.ps1)
+### Recorded archive metadata
+
+| Property | Recorded result |
+|---|---:|
+| Archive size | 151,864,651 bytes |
+| ZIP entries | 152 |
+| File entries | 146 |
+| Directory entries | 6 |
+| Total uncompressed file size | 209,474,922 bytes |
+| Successful file reads | 146 |
+| Failed file reads | 0 |
+| Duplicate path groups | 0, from a separate case-insensitive check |
+
+**Archive SHA-256:**
+
+```text
+86BA2B69C3BBC3194BD5CEB1FD62CE29B23CFB18F0113B1946057DFED7D96AA9
+```
+
+The archive was inspected in place. It was not extracted, and the game executable was not run.
+
+A repeat inspection using the revised report generator produced matching archive identity and recorded results. Both inspections were performed by the maintainer; they are not independent third-party verification.
+
+These results establish recorded archive readability and metadata only. They do not establish software safety, authenticity, launchability, or redistribution permission.
+
+Read the full [Archive Inspection Report](reports/ARCHIVE-INSPECTION-2026-12-11.md) and [Technical Archive Notes](technical/ARCHIVE-INSPECTION.md).
 
 ## Third-party executable examination
 
-A third-party researcher reported conducting a static examination of `duskmend/duskmend.exe` after receiving the original archive from the investigation maintainer. The executable's SHA-256 was subsequently calculated directly from the archive entry and matched the hash in the researcher's report.
+A third-party researcher reported examining the executable from the original archive using static analysis on Linux, without executing it.
 
-The supplied VirusTotal report records detections by AliCloud, Rising and Tencent, along with executable tags. Separately supplied material contains DNS/TLS observations involving Discord and GoFile; their originating report has not been verified. The VirusTotal detections and tags are report observations, not proof of malicious functionality. The separately supplied DNS/TLS observations have unverified provenance and do not, by themselves, establish malicious communication or data exfiltration.
+The maintainer subsequently calculated the SHA-256 of the executable entry directly from the original ZIP archive. It matched the hash supplied in the third-party analysis.
 
-Separately, the third-party researcher reported unusual packaged resources, including `horde_nights.bin`, `salt.bin` and `icudtl.dat.bak`, and described observations from the small `boot.js` file. These static observations have not yet been independently reproduced by the maintainer. The researcher also cautioned that some installer-related indicators may be normal installer behaviour.
+### Executable identity
 
-The investigation therefore treats the executable as suspicious and requiring further examination, not as conclusively confirmed malware. See [E-008 in the evidence register](evidence/REGISTER.md).
+| Property | Value |
+|---|---|
+| Archive entry | `duskmend/duskmend.exe` |
+| Executable size | 116,550,898 bytes |
+| SHA-256 | `21311B3FF20C8081A2C946A95648CCCA68077F7D134900949F8C0250E3AEA3E6` |
+| Identity comparison | Match with the third-party supplied hash |
+
+### Reported observations
+
+The supplied VirusTotal report lists detections from AliCloud, Rising and Tencent. It also records executable tags and identifies the file as an unsigned PE32 NSIS installer.
+
+Separately, the researcher reported:
+
+- Packaged resources they considered unusual, including `horde_nights.bin`, `salt.bin` and `icudtl.dat.bak`.
+- An interpretation that `salt.bin` might be associated with an encrypted payload. This has not been independently verified.
+- Limited observations from the small `boot.js` file.
+- No obvious URLs, webhooks, Discord integration or cookie/token collection in that particular file.
+- Network indicators involving Discord and GoFile in separately supplied material whose originating report has not been verified.
+
+### Important limitations
+
+These observations must remain attributed to their respective sources.
+
+- Antivirus detections are not conclusive proof of malicious functionality.
+- Installer-related tags may have benign explanations.
+- A limited examination of one JavaScript file cannot establish the behaviour of the complete application.
+- Network indicators do not, by themselves, prove malicious communication or data exfiltration.
+- The maintainer has not independently reproduced the detailed third-party analysis.
+
+**Assessment:** Suspicious and deserving of further non-executing examination. No definitive malware classification is made.
+
+Full documentation: [E-008 — Third-party executable examination](evidence/REGISTER.md#e-008--third-party-static-examination-of-the-original-executable).
+
+## Evidence and confidence
+
+The investigation separates direct observations, reported findings and interpretations.
+
+| Label | Meaning |
+|---|---|
+| **Confirmed** | Directly reproduced from a primary source or artifact with sufficient capture details. |
+| **Supported** | A credible source supports the observation, but limitations or missing independent corroboration remain. |
+| **Unverified** | Reported or observed once without sufficient independent reproduction. |
+| **Contradicted** | Reliable evidence conflicts with the claim. |
+| **Unknown** | Available evidence is insufficient to reach a conclusion. |
+
+Every evidence entry should identify its source, type, observation, status and limitations.
+
+A SHA-256 hash identifies a particular byte sequence. It does not prove authenticity, safety, ownership or authorisation.
+
+Maintainer-generated results must not be described as independent verification.
+
+See the complete [Evidence Register](evidence/REGISTER.md).
+
+## Methodology
+
+This project follows a source-led, passive-first approach.
+
+1. **Collect:** Record publicly available sources and their access dates.
+2. **Preserve:** Record relevant observations, metadata and hashes where appropriate.
+3. **Attribute:** Identify whether information is first-party, third-party or maintainer-generated.
+4. **Verify:** Reproduce observations where practical and lawful.
+5. **Assess:** Separate direct facts from interpretations and hypotheses.
+6. **Document:** Record limitations, disagreements and unanswered questions.
+7. **Update:** Correct the record when new verifiable evidence becomes available.
+
+The project follows these principles:
+
+- Public sources only.
+- Minimise personal data.
+- Prefer passive collection.
+- Record reproducible methods.
+- Avoid unsupported accusations.
+- Respect copyright and distribution rights.
+- Keep uncertainty visible.
+
+Read the full [Methodology](METHODOLOGY.md).
+
+## Repository structure
+
+```text
+duskmend-osint/
+│
+├── README.md
+├── CHANGELOG.md
+├── METHODOLOGY.md
+│
+├── evidence/
+│   └── REGISTER.md
+│
+├── reports/
+│   ├── INITIAL-FINDINGS.md
+│   └── ARCHIVE-INSPECTION-2026-12-11.md
+│
+├── scripts/
+│   ├── Get-ArchiveReport.ps1
+│   └── hash-files.ps1
+│
+├── sources/
+│   └── SOURCE-REGISTER.md
+│
+├── technical/
+│   └── ARCHIVE-INSPECTION.md
+│
+└── timeline/
+    └── TIMELINE.md
+```
+
+### Important files
+
+| File | Purpose |
+|---|---|
+| [README.md](README.md) | Project overview and current status |
+| [CHANGELOG.md](CHANGELOG.md) | Dated project updates |
+| [METHODOLOGY.md](METHODOLOGY.md) | Research principles and methods |
+| [evidence/REGISTER.md](evidence/REGISTER.md) | Evidence IDs, sources and limitations |
+| [timeline/TIMELINE.md](timeline/TIMELINE.md) | Dated events and research activity |
+| [sources/SOURCE-REGISTER.md](sources/SOURCE-REGISTER.md) | Public sources consulted |
+| [reports/INITIAL-FINDINGS.md](reports/INITIAL-FINDINGS.md) | Preliminary investigation findings |
+| [reports/ARCHIVE-INSPECTION-2026-12-11.md](reports/ARCHIVE-INSPECTION-2026-12-11.md) | Detailed archive inspection summary |
+| [technical/ARCHIVE-INSPECTION.md](technical/ARCHIVE-INSPECTION.md) | Technical inspection notes |
+
+## Reproduction and technical notes
+
+The repository includes PowerShell scripts for local, non-executing file examination:
+
+- [`Get-ArchiveReport.ps1`](scripts/Get-ArchiveReport.ps1) — read-only ZIP archive inspection and reporting.
+- [`hash-files.ps1`](scripts/hash-files.ps1) — SHA-256 file inventory generation.
+
+These scripts are intended to examine files supplied by the operator. They do not execute inspected game binaries.
+
+Review scripts before using them. Understand their input requirements, output behaviour and limitations.
+
+The archive inspection reports and raw CSV/JSON artefacts are not all included in the public repository. Their absence is documented where relevant.
+
+No claim of independent reproduction should be made unless an independent reviewer has actually repeated the relevant procedure and documented their results.
+
+## Safety, privacy and responsible research
+
+This project is intended to document public information and technical observations responsibly.
+
+**The investigation does not require anyone to run the game or an unknown executable.**
+
+Please:
+
+- Do not execute suspicious files to reproduce a finding.
+- Do not disable security protections.
+- Do not publish passwords, tokens, private contact information or personal records.
+- Do not upload private or copyrighted files to public analysis services.
+- Do not attempt unauthorised access, exploitation or intrusive scanning.
+- Do not redistribute the game, executable or copyrighted assets without permission.
+- Do not interpret a reputation score or antivirus detection as a final verdict.
+
+The original archive and executable are not distributed through this repository.
+
+## Corrections and contributions
+
+Corrections and evidence-based improvements are welcome.
+
+A useful correction should include:
+
+1. The relevant evidence ID or README section.
+2. A public source URL or reproducible observation.
+3. The date the information was collected.
+4. A concise explanation of the correction.
+5. Any relevant limitations or alternative explanations.
+
+Do not submit private personal information, credentials, leaked data, or copyrighted game files.
+
+The maintainer may decline submissions that cannot be verified or that introduce privacy, safety or legal concerns.
+
+## Sources and further reading
+
+### Public project and domain sources
+
+- [Duskmend public profile on X](https://x.com/duskmend)
+- [Duskmend website](https://duskmend.com)
+- [Gridinsoft domain reputation report](https://gridinsoft.com/online-virus-scanner/url/duskmend.com)
+- **Advertised shortened URL (destination unverified):** `https://t.co/hmQn2rdpcM`
+
+### Internal research records
+
+- [Evidence Register](evidence/REGISTER.md)
+- [Source Register](sources/SOURCE-REGISTER.md)
+- [Public Timeline](timeline/TIMELINE.md)
+- [Initial Findings Report](reports/INITIAL-FINDINGS.md)
+- [Archive Inspection Report](reports/ARCHIVE-INSPECTION-2026-12-11.md)
+- [Technical Archive Notes](technical/ARCHIVE-INSPECTION.md)
+- [Methodology](METHODOLOGY.md)
+- [Changelog](CHANGELOG.md)
+
+### Project links
+
+- [GitHub repository](https://github.com/ItsElarumi/duskmend-osint)
+- [Maintainer GitHub profile](https://github.com/ItsElarumi)
+
+---
+
+## Credits
+
+- **Research and documentation:** Elarumi
+- **Project:** DUSKMEND // Public-Source Investigation
+- **Purpose:** Independent investigation, education and documentation
+- **Status:** Ongoing
+
+<div align="center">
+
+---
+
+*Published by your favourite e-girl: **Elarumi** 💜*
+
+*Evidence over assumptions. Sources over speculation. Curiosity with responsibility.*
+
+**Beyond the Game. Beyond the Noise.**
+
+</div>
