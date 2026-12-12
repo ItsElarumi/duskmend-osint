@@ -39,6 +39,7 @@ Maintained by **[Elarumi](https://github.com/ItsElarumi)**
 - [Research roadmap](RESEARCH-ROADMAP.md)
 - [Archive inspection](#archive-inspection)
 - [Third-party executable examination](#third-party-executable-examination)
+- [Discord account-compromise reports](#discord-account-compromise-reports)
 - [Evidence and confidence](#evidence-and-confidence)
 - [Methodology](#methodology)
 - [Repository structure](#repository-structure)
@@ -116,7 +117,8 @@ The following table summarises the current state of the investigation. It is not
 | Website reputation | A third-party report describes the domain as an Emerging Website and notes recent registration and limited reputation data. | Third-party observation | E-004 in the [Evidence Register](evidence/REGISTER.md); S-002 |
 | Archive identity and readability | The maintainer recorded the original archive's SHA-256 and successfully read 146 file entries. | Maintainer-observed | [E-007](evidence/REGISTER.md#e-007) |
 | Earlier archive observations | Earlier maintainer-reported layout and archive observations remain documented with their limitations. | Historical / unverified | E-005, E-006 in the [Evidence Register](evidence/REGISTER.md) |
-| Executable identity and analysis | The executable hash matched the hash supplied by a third-party researcher; detailed analysis remains third-party reported. | Hash-matched / third-party reported | [E-008](evidence/REGISTER.md#e-008) |
+| Executable identity and analysis | The executable hash matched the hash supplied by a third-party researcher; detailed analysis remains third-party reported. | Hash-matched / third-party reported | [E-008](evidence/REGISTER.md) |
+| Discord account-compromise reports | Participant-supplied screenshots show a claim of hacking and reports of possible account compromise. | Unverified screenshot observations | [E-009](evidence/REGISTER.md); [S-005](sources/SOURCE-REGISTER.md) |
 | Runtime behaviour | No verified runtime assessment is available in this investigation. | Unknown | No conclusive evidence recorded |
 | Redistribution permission | No verified permission to redistribute the game or its assets has been established. | Unknown | No authoritative permission recorded
 
@@ -209,6 +211,17 @@ These observations must remain attributed to their respective sources.
 
 Full documentation: [E-008 — Third-party executable examination](evidence/REGISTER.md#e-008--third-party-static-examination-of-the-original-executable).
 
+
+## Discord account-compromise reports
+
+Four participant-supplied screenshots reviewed on 2026-12-12 show a Discord message in which an account claims to be a hacker and asks whether an executable was opened. The conversation also contains a participant's report that friends said an account had been hacked, and a separate mention of another allegedly compromised account.
+
+These screenshots are **unverified user-supplied observations**, not authenticated platform records. They do not establish that any account was compromised, who controlled an account when the messages were sent, that an executable was opened, that data was accessed, or that the executable caused an account compromise. The screenshots do not establish a connection between the executable mentioned in the conversation and the Duskmend sample examined elsewhere in this repository.
+
+The original screenshots are not published because they contain third-party account identifiers, profile images, biographical information and social-graph details. The public report uses neutral Account A/B/C placeholders and records the limitations without identifying the account holders.
+
+See [E-009 in the Evidence Register](evidence/REGISTER.md), [S-005 in the Source Register](sources/SOURCE-REGISTER.md), and the [Preliminary Discord Screenshot Review](reports/DISCORD-ACCOUNT-COMPROMISE-OBSERVATIONS-2026-12-12.md).
+
 ## Evidence and confidence
 
 The investigation separates direct observations, reported findings and interpretations.
@@ -268,7 +281,8 @@ duskmend-osint/
 │
 ├── reports/
 │   ├── INITIAL-FINDINGS.md
-│   └── ARCHIVE-INSPECTION-2026-12-11.md
+│   ├── ARCHIVE-INSPECTION-2026-12-11.md
+│   └── DISCORD-ACCOUNT-COMPROMISE-OBSERVATIONS-2026-12-12.md
 │
 ├── scripts/
 │   ├── Get-ArchiveReport.ps1
@@ -297,6 +311,7 @@ duskmend-osint/
 | [sources/SOURCE-REGISTER.md](sources/SOURCE-REGISTER.md) | Public sources consulted |
 | [reports/INITIAL-FINDINGS.md](reports/INITIAL-FINDINGS.md) | Preliminary investigation findings |
 | [reports/ARCHIVE-INSPECTION-2026-12-11.md](reports/ARCHIVE-INSPECTION-2026-12-11.md) | Detailed archive inspection summary |
+| [reports/DISCORD-ACCOUNT-COMPROMISE-OBSERVATIONS-2026-12-12.md](reports/DISCORD-ACCOUNT-COMPROMISE-OBSERVATIONS-2026-12-12.md) | Preliminary, privacy-preserving review of participant-supplied Discord screenshots |
 | [technical/ARCHIVE-INSPECTION.md](technical/ARCHIVE-INSPECTION.md) | Technical inspection notes |
 
 ## Reproduction and technical notes
@@ -364,6 +379,7 @@ The maintainer may decline submissions that cannot be verified or that introduce
 - [Public Timeline](timeline/TIMELINE.md)
 - [Initial Findings Report](reports/INITIAL-FINDINGS.md)
 - [Archive Inspection Report](reports/ARCHIVE-INSPECTION-2026-12-11.md)
+- [Discord Account-Compromise Screenshot Review](reports/DISCORD-ACCOUNT-COMPROMISE-OBSERVATIONS-2026-12-12.md)
 - [Technical Archive Notes](technical/ARCHIVE-INSPECTION.md)
 - [Methodology](METHODOLOGY.md)
 - [Research Roadmap](RESEARCH-ROADMAP.md)
