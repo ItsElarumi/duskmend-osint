@@ -1,3 +1,18 @@
+> [!CAUTION]
+> **INDEPENDENT RESEARCH — NO AFFILIATION OR ENDORSEMENT**
+>
+> This repository is an independent research project. It is **not affiliated with, associated with, authorised by, sponsored by, or endorsed by** Duskmend, its developers, publishers, distributors, owners, or any other third party mentioned in this repository, unless explicitly stated otherwise.
+>
+> This research is published in good faith for **investigative, educational, informational, documentation, and public-interest purposes**. Its aim is to examine available information, document observations, preserve relevant evidence, and encourage informed assessment.
+>
+> The inclusion of a company, product, service, domain, individual, file, or other entity does not imply wrongdoing. Findings are presented according to their available sources and verification status. Third-party reports, security-tool detections, indicators, and unverified observations must not be interpreted as conclusive proof of malicious activity.
+>
+> This repository does not claim to provide an official security assessment, certification, or definitive malware classification. Information may be incomplete, change over time, or require further independent verification.
+>
+> All third-party names, logos, trademarks, and other intellectual property remain the property of their respective owners. Their inclusion is for identification and research purposes only and does not imply permission, partnership, or endorsement.
+>
+> The maintainer makes no guarantee that the information is complete or error-free. Readers should exercise their own judgement and follow applicable laws when using this research.
+
 # DUSKMEND // Public-Source Investigation
 
 **Maintained by:** Elarumi  
