@@ -1,6 +1,6 @@
 # Repository Confidentiality and Responsible-Handling Notice
 
-> **Notice only — this is not an NDA and does not create a contract merely by viewing this public repository.**
+> **Notice only - this is not an NDA and does not create a contract merely by viewing this public repository.**
 
 This repository contains independent research material. Some working materials, private correspondence, screenshots, account identifiers, and personal information may be confidential or sensitive and are intentionally not published here.
 
