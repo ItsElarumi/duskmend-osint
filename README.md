@@ -36,6 +36,7 @@ Maintained by **[Elarumi](https://github.com/ItsElarumi)**
 - [Investigation scope](#investigation-scope)
 - [Current findings](#current-findings)
 - [Open research questions](#open-research-questions)
+- [Research roadmap](RESEARCH-ROADMAP.md)
 - [Archive inspection](#archive-inspection)
 - [Third-party executable examination](#third-party-executable-examination)
 - [Evidence and confidence](#evidence-and-confidence)
@@ -108,17 +109,16 @@ This is an evidence-led research project, not an attempt to establish guilt, ide
 
 The following table summarises the current state of the investigation. It is not a final verdict.
 
-| Area | Current observation | Status |
-|---|---|---|
-| Public project identity | A public profile advertises a hand-drawn metroidvania and free Windows Early Access. | Supported |
-| Advertised download route | A shortened URL was publicly advertised. Its final destination has not been independently confirmed in this project. | Unverified |
-| Website reputation | A third-party report describes the domain as an Emerging Website and notes recent registration and limited reputation data. | Third-party observation |
-| Archive identity | The maintainer recorded the original archive's SHA-256. | Maintainer-observed |
-| Archive readability | 146 file entries were successfully read during the documented inspection. | Maintainer-observed |
-| Executable identity | The executable hash matched the hash supplied by a third-party researcher. | Hash-matched |
-| Executable analysis | Detailed static-analysis observations were supplied by a third party and have not yet been independently reproduced. | Third-party reported |
-| Runtime behaviour | No verified runtime assessment is available in this investigation. | Unknown |
-| Redistribution permission | No verified permission to redistribute the game or its assets has been established. | Unknown |
+| Area | Current observation | Status | Evidence / source |
+|---|---|---|---|
+| Public project identity | A public profile advertises a hand-drawn metroidvania and free Windows Early Access. | Supported | [E-001](evidence/REGISTER.md#e-001); [S-001](sources/SOURCE-REGISTER.md#source-register) |
+| Advertised download route | A shortened URL was publicly advertised. Its final destination has not been independently confirmed in this project. | Unverified | [E-002](evidence/REGISTER.md#e-002); S-001, S-004 |
+| Website reputation | A third-party report describes the domain as an Emerging Website and notes recent registration and limited reputation data. | Third-party observation | [E-004](evidence/REGISTER.md#e-004); S-002 |
+| Archive identity and readability | The maintainer recorded the original archive's SHA-256 and successfully read 146 file entries. | Maintainer-observed | [E-007](evidence/REGISTER.md#e-007) |
+| Earlier archive observations | Earlier maintainer-reported layout and archive observations remain documented with their limitations. | Historical / unverified | E-005, E-006 in the [Evidence Register](evidence/REGISTER.md) |
+| Executable identity and analysis | The executable hash matched the hash supplied by a third-party researcher; detailed analysis remains third-party reported. | Hash-matched / third-party reported | [E-008](evidence/REGISTER.md#e-008) |
+| Runtime behaviour | No verified runtime assessment is available in this investigation. | Unknown | No conclusive evidence recorded |
+| Redistribution permission | No verified permission to redistribute the game or its assets has been established. | Unknown | No authoritative permission recorded
 
 For the supporting records, see the [Evidence Register](evidence/REGISTER.md) and [Public Timeline](timeline/TIMELINE.md).
 
@@ -134,6 +134,8 @@ The following questions identify gaps in the current evidence. They are research
 6. **Redistribution permission:** Is there an authoritative licence or explicit permission covering redistribution of the game, executable or associated assets?
 
 Progress should be recorded in the [Evidence Register](evidence/REGISTER.md), [Source Register](sources/SOURCE-REGISTER.md) and [Public Timeline](timeline/TIMELINE.md), as appropriate. If a question cannot be answered, that limitation should remain visible rather than being replaced with speculation.
+
+The [Research Roadmap](RESEARCH-ROADMAP.md) tracks each question, its current status, required evidence and completion criteria.
 
 ## Archive inspection
 
@@ -259,6 +261,7 @@ duskmend-osint/
 ├── README.md
 ├── CHANGELOG.md
 ├── METHODOLOGY.md
+├── RESEARCH-ROADMAP.md
 │
 ├── evidence/
 │   └── REGISTER.md
@@ -287,7 +290,8 @@ duskmend-osint/
 |---|---|
 | [README.md](README.md) | Project overview and current status |
 | [CHANGELOG.md](CHANGELOG.md) | Dated project updates |
-| [METHODOLOGY.md](METHODOLOGY.md) | Research principles and methods |
+| [METHODOLOGY.md](METHODOLOGY.md) | Research principles, source preservation and verification methods |
+| [RESEARCH-ROADMAP.md](RESEARCH-ROADMAP.md) | Open questions, priorities, evidence requirements and completion criteria |
 | [evidence/REGISTER.md](evidence/REGISTER.md) | Evidence IDs, sources and limitations |
 | [timeline/TIMELINE.md](timeline/TIMELINE.md) | Dated events and research activity |
 | [sources/SOURCE-REGISTER.md](sources/SOURCE-REGISTER.md) | Public sources consulted |
@@ -362,6 +366,7 @@ The maintainer may decline submissions that cannot be verified or that introduce
 - [Archive Inspection Report](reports/ARCHIVE-INSPECTION-2026-12-11.md)
 - [Technical Archive Notes](technical/ARCHIVE-INSPECTION.md)
 - [Methodology](METHODOLOGY.md)
+- [Research Roadmap](RESEARCH-ROADMAP.md)
 - [Changelog](CHANGELOG.md)
 
 ### Project links
