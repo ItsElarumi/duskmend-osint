@@ -31,3 +31,19 @@ A source's existence does not automatically establish the accuracy of its claims
 - Look for official distribution terms and licensing information.
 
 No private personal information is required for this investigation.
+
+## Preservation and traceability checklist
+
+For each source update, add or revise a source-register entry and link it to the relevant evidence IDs.
+
+- Record the original URL and any observed redirect destination separately.
+- Record the collection date and UTC time when actually known; state when a time or timezone is unavailable.
+- Record whether the source is first-party, third-party or maintainer-generated.
+- Summarise the specific observation and its context without presenting a source's claim as independently established fact.
+- Record the capture method and tool/version where applicable.
+- If a local capture or generated research artefact is lawfully retained, record its SHA-256 and storage/reference location where appropriate.
+- Note access restrictions, missing context, changes over time and any limitations.
+- Retain only material that may lawfully and responsibly be kept. Do not publish private information, credentials, private communications or copyrighted game files.
+- Do not claim that a page was archived, captured or independently verified unless that action actually occurred.
+
+A source hash identifies the bytes of the retained capture, not the authenticity of the source or the truth of its contents. A search result or snippet is not a substitute for reviewing the underlying source.
