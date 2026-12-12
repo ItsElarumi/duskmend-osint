@@ -9,6 +9,7 @@ All dates below are dates stated by sources or dates of maintainer review. Do no
 | 2026-12-11 | Initial Elarumi review of the public profile, advertised short URL, and reputation report. | This repository's initial collection | Confirmed as project activity |
 | 2026-12-11 20:36:38 UTC | Maintainer-operated, read-only archive inspection recorded in E-007. | [E-007](../evidence/REGISTER.md); [archive inspection report](../reports/ARCHIVE-INSPECTION-2026-12-11.md) | Supported; maintainer-operated, not independently reproduced |
 | 2026-12-11T22:09:11.0895169Z | Repeat maintainer-operated archive inspection using the revised report generator; results match E-007. | [E-007](../evidence/REGISTER.md); [archive inspection report](../reports/ARCHIVE-INSPECTION-2026-12-11.md) | Supported; repeat maintainer result, not independent verification |
+| 2026-12-12 | Third-party researcher reported non-executing static examination of `duskmend/duskmend.exe`; maintainer SHA-256 matched the same executable in the inspected ZIP. | [E-008](../evidence/REGISTER.md) | Researcher-reported examination; executable identity hash-matched by maintainer |
 
 ## Update policy
 

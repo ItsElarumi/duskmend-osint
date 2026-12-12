@@ -71,3 +71,13 @@ Corrections should include a source URL, capture date, and a concise explanation
 - [Source register](sources/SOURCE-REGISTER.md)
 - [Archive inspection script](scripts/Get-ArchiveReport.ps1)
 - [SHA-256 file inventory script](scripts/hash-files.ps1)
+
+## Third-party executable examination
+
+A third-party researcher reported conducting a static examination of `duskmend/duskmend.exe` after receiving the original archive from the investigation maintainer. The executable's SHA-256 was subsequently calculated directly from the archive entry and matched the hash in the researcher's report.
+
+The supplied VirusTotal report records detections by AliCloud, Rising and Tencent, along with executable tags. Separately supplied material contains DNS/TLS observations involving Discord and GoFile; their originating report has not been verified. The VirusTotal detections and tags are report observations, not proof of malicious functionality. The separately supplied DNS/TLS observations have unverified provenance and do not, by themselves, establish malicious communication or data exfiltration.
+
+Separately, the third-party researcher reported unusual packaged resources, including `horde_nights.bin`, `salt.bin` and `icudtl.dat.bak`, and described observations from the small `boot.js` file. These static observations have not yet been independently reproduced by the maintainer. The researcher also cautioned that some installer-related indicators may be normal installer behaviour.
+
+The investigation therefore treats the executable as suspicious and requiring further examination, not as conclusively confirmed malware. See [E-008 in the evidence register](evidence/REGISTER.md).

@@ -49,3 +49,19 @@ Access/review date for this initial register: **2026-12-11 (UTC)**.
 - **Privacy check:** The repeat JSON report contains no absolute ArchivePath field.
 - **Limitations:** This verifies readability and recorded archive metadata, not software safety, authenticity, launchability, or redistribution rights. The result was produced by the project maintainer, not an independent third party.
 - **Public summary:** `reports/ARCHIVE-INSPECTION-2026-12-11.md`
+
+### E-008 — Third-party static examination of the original executable
+
+- **Sample:** `duskmend/duskmend.exe`, contained in the early-access ZIP archive.
+- **Executable SHA-256:** `21311B3FF20C8081A2C946A95648CCCA68077F7D134900949F8C0250E3AEA3E6`.
+- **Executable size:** 116,550,898 bytes.
+- **Identity verification:** The maintainer computed the SHA-256 of the executable entry directly from the original ZIP archive. It matched the hash supplied in the third-party analysis.
+- **Archive SHA-256:** `86BA2B69C3BBC3194BD5CEB1FD62CE29B23CFB18F0113B1946057DFED7D96AA9`.
+- **Analysis attribution:** A third-party researcher supplied static-analysis observations after receiving a copy of the original ZIP from the maintainer. The researcher reported examining the executable on Linux without executing it.
+- **Supplied VirusTotal report findings:** The supplied report lists detections by AliCloud (`Miner:Win/Miner.gyf`), Rising (`Trojan.Miner!8.EA1 (CLOUD)`) and Tencent (`Win32.Trojan.Stealer.RydQ`). The report also identifies the file as an unsigned PE32 NSIS installer and lists tags including persistence, self-delete, debug-environment detection and network-adapter checks. These are report contents, not independently verified behaviour.
+- **Researcher-reported packaged-resource observations:** The researcher reported resources they considered unusual, named `horde_nights.bin`, `salt.bin` and `icudtl.dat.bak`. The researcher interpreted `salt.bin` as potentially being associated with an encrypted payload; this interpretation has not been independently verified.
+- **Researcher-reported `boot.js` observations:** The researcher described the file as approximately 11 KB and reported finding no obvious URLs, webhooks, Discord integration or cookie/token collection in that file. This limited observation does not establish the behaviour of the complete application or installer.
+- **Third-party-supplied network indicators (source unverified):** The supplied material records DNS and TLS observations involving Discord and GoFile domains, including file-storage-related signatures for GoFile. These observations do not, by themselves, establish malicious communication or data exfiltration.
+- **Limitations:** The detailed findings are attributed to the third-party researcher and have not yet been independently reproduced by the maintainer. The original third-party analysis export and complete extraction records are not currently part of this evidence entry. Antivirus detections and static indicators are not conclusive proof of malicious functionality.
+- **Assessment:** Suspicious; further non-executing examination is warranted. No definitive malware classification is made by this entry.
+- **Status:** Executable identity matched; analytical findings remain third-party reported observations.
