@@ -14,6 +14,8 @@ A source's existence does not automatically establish the accuracy of its claims
 | S-003 | Duskmend website | https://duskmend.com | Website/domain | Identify the website associated with the investigation | Domain control and project ownership require independent confirmation |
 | S-004 | Shortened download URL | https://t.co/hmQn2rdpcM | Publicly advertised redirect | Record the advertised download route | Final destination was not verified during initial review |
 
+| S-005 | Four Discord screenshots supplied to the maintainer by a participant | Not publicly linked; privately supplied material | User-supplied screenshots / private correspondence | Record a participant's report of possible Discord account compromise and the visible message/profile observations | Not independently authenticated; timestamps and timezone uncertain; account identifiers and third-party profile details withheld; originals are not published |
+
 ## Source handling
 
 - Record the access date and, where reliably available, the access time and time zone. Do not invent missing timestamps.
