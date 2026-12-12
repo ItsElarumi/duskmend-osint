@@ -363,6 +363,13 @@ Do not submit private personal information, credentials, leaked data, or copyrig
 
 The maintainer may decline submissions that cannot be verified or that introduce privacy, safety or legal concerns.
 
+## Confidentiality and privacy
+
+- [Repository Confidentiality and Responsible-Handling Notice](legal/REPOSITORY-CONFIDENTIALITY-NOTICE.md)
+- [Confidentiality and Non-Disclosure Agreement Template](legal/CONFIDENTIALITY-AGREEMENT-TEMPLATE.md)
+
+The notice describes responsible handling expectations; it does not create an NDA merely by viewing this public repository. The agreement template is for separate, voluntary agreement between identified parties. Do not publish completed agreements or private personal details in this repository.
+
 ## Sources and further reading
 
 ### Public project and domain sources
