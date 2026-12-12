@@ -35,6 +35,7 @@ Maintained by **[Elarumi](https://github.com/ItsElarumi)**
 - [Project status](#project-status)
 - [Investigation scope](#investigation-scope)
 - [Current findings](#current-findings)
+- [Open research questions](#open-research-questions)
 - [Archive inspection](#archive-inspection)
 - [Third-party executable examination](#third-party-executable-examination)
 - [Evidence and confidence](#evidence-and-confidence)
@@ -120,6 +121,19 @@ The following table summarises the current state of the investigation. It is not
 | Redistribution permission | No verified permission to redistribute the game or its assets has been established. | Unknown |
 
 For the supporting records, see the [Evidence Register](evidence/REGISTER.md) and [Public Timeline](timeline/TIMELINE.md).
+
+## Open research questions
+
+The following questions identify gaps in the current evidence. They are research priorities, **not allegations or conclusions**. A question should only be marked resolved when the supporting evidence, source and limitations have been documented in the relevant research records.
+
+1. **Advertised download destination:** Can the final destination of the publicly advertised shortened download link be established from a reliable, independently verifiable source?
+2. **Third-party executable observations:** Can the reported static-analysis observations be independently reproduced against the same SHA-256-identified executable?
+3. **Packaged resource files:** What can be established about the purpose and format of the reported unusual packaged resources through safe, non-executing examination?
+4. **Public network observations:** Can the reported DNS and TLS observations be traced to their original report and independently corroborated, with sufficient context to avoid over-interpreting them?
+5. **Runtime behaviour:** Is there reliable, safely obtained evidence that clarifies application behaviour without requiring readers to execute unknown software?
+6. **Redistribution permission:** Is there an authoritative licence or explicit permission covering redistribution of the game, executable or associated assets?
+
+Progress should be recorded in the [Evidence Register](evidence/REGISTER.md), [Source Register](sources/SOURCE-REGISTER.md) and [Public Timeline](timeline/TIMELINE.md), as appropriate. If a question cannot be answered, that limitation should remain visible rather than being replaced with speculation.
 
 ## Archive inspection
 
