@@ -15,19 +15,6 @@ Access/review date for this initial register: **2026-12-11 (UTC)**.
 
 **Historical size-unit note:** E-005 used the approximate figure "199.77 MB" without recording whether MB meant decimal megabytes or mebibytes (MiB). The original unit convention is unknown. E-007 records the later inspection's exact uncompressed size in bytes; the earlier approximate figure should not be treated as an independently verified conversion.
 
-### E-009 — User-supplied Discord account-compromise screenshots (2026-12-12)
-
-- **Source:** Four screenshots supplied to the maintainer by a participant; see S-005.
-- **Type:** User-supplied screenshot observations / incident lead.
-- **Observation:** The screenshots show a Discord message in which an account claims to be a hacker and asks whether an executable was opened. The conversation includes a statement that the sender did not obtain the recipient's data. A participant reports that friends said an account had been hacked and separately mentions another allegedly hacked account. The screenshots also show profile views for different accounts.
-- **Participant-recorded time:** A message in the screenshot records 12:43 PM on Saturday, 2026-12-12. Visible device/app times range approximately 12:41–12:45. Timezone, device clock accuracy and original capture metadata are not independently established.
-- **Status:** Unverified; screenshot content only.
-- **What this supports:** That the supplied screenshots display these messages and profile views, and that a participant reported possible account compromise.
-- **What it does not establish:** Actual account compromise, message authorship, account ownership at the time, executable execution, data access or exfiltration, causation, impersonation, or a connection between the discussed executable and the Duskmend sample.
-- **Privacy handling:** Public report uses Account A/B/C placeholders. Original screenshots are not committed because they contain account identifiers, profile images, biographical details and social-graph information about third parties.
-- **Assessment:** Preserve as an unverified lead only. No allegation or attribution is made.
-- **Detailed report:** `reports/DISCORD-ACCOUNT-COMPROMISE-OBSERVATIONS-2026-12-12.md`.
-
 ## Evidence confidence definitions
 
 - **Confirmed:** directly reproduced from a primary source or artifact, with sufficient capture details.
@@ -78,3 +65,16 @@ Access/review date for this initial register: **2026-12-11 (UTC)**.
 - **Limitations:** The detailed findings are attributed to the third-party researcher and have not yet been independently reproduced by the maintainer. The original third-party analysis export and complete extraction records are not currently part of this evidence entry. Antivirus detections and static indicators are not conclusive proof of malicious functionality.
 - **Assessment:** Suspicious; further non-executing examination is warranted. No definitive malware classification is made by this entry.
 - **Status:** Executable identity matched; analytical findings remain third-party reported observations.
+
+### E-009 — User-supplied Discord account-compromise screenshots (2026-12-12)
+
+- **Source:** Four screenshots supplied to the maintainer by a participant; see S-005.
+- **Type:** User-supplied screenshot observations / incident lead.
+- **Observation:** The screenshots show a Discord message in which an account claims to be a hacker and asks whether an executable was opened. The conversation includes a statement that the sender did not obtain the recipient's data. A participant reports that friends said an account had been hacked and separately mentions another allegedly hacked account. The screenshots also show profile views for different accounts.
+- **Participant-recorded time:** A message in the screenshot records 12:43 PM on Saturday, 2026-12-12. Visible device/app times range approximately 12:41–12:45. Timezone, device clock accuracy and original capture metadata are not independently established.
+- **Status:** Unverified; screenshot content only.
+- **What this supports:** That the supplied screenshots display these messages and profile views, and that a participant reported possible account compromise.
+- **What it does not establish:** Actual account compromise, message authorship, account ownership at the time, executable execution, data access or exfiltration, causation, impersonation, or a connection between the discussed executable and the Duskmend sample.
+- **Privacy handling:** Public report uses Account A/B/C placeholders. Original screenshots are not committed because they contain account identifiers, profile images, biographical details and social-graph information about third parties.
+- **Assessment:** Preserve as an unverified lead only. No allegation or attribution is made.
+- **Detailed report:** `reports/DISCORD-ACCOUNT-COMPROMISE-OBSERVATIONS-2026-12-12.md`.
