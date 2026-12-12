@@ -1,0 +1,9 @@
+
+# Local documentation backups
+*.md.*.bak
+
+# Local raw archive inspection artefacts
+/reports/archive-inspection/
+
+# Local backup files
+*.bak

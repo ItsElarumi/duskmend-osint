@@ -6,7 +6,7 @@
 2. **Minimize personal data.** Investigate the product and distribution chain, not private individuals.
 3. **Passive collection first.** Prefer public pages, published records, and local file metadata.
 4. **Reproducibility.** Record URL, collection time (UTC), tool/version, and exact observation.
-5. **Separate facts from interpretation.** Label confidence and explain limitations.
+5. **Separate facts from interpretation.** Label confidence and explain limitations. Distinguish maintainer-generated observations from independent reproduction.
 6. **No unsupported accusations.** A reputation warning is a lead, not a malware verdict.
 7. **Respect rights.** Do not redistribute binaries, assets, or other copyrighted material without permission.
 

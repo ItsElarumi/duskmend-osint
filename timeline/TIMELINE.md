@@ -5,8 +5,10 @@ All dates below are dates stated by sources or dates of maintainer review. Do no
 | Date | Event | Source | Confidence |
 |---|---|---|---|
 | 2026-11-14 | Third-party domain report lists this as the registration date for duskmend.com. | [Gridinsoft report](https://gridinsoft.com/online-virus-scanner/url/duskmend.com) | Supported; third-party report |
-| 2026-12-05 | Gridinsoft report review date; describes the domain as an unsettled/uncertain website. | [Gridinsoft report](https://gridinsoft.com/online-virus-scanner/url/duskmend.com) | Supported; third-party report |
-| 2026-12-11 | Initial Elarumi review of the public profile, advertised short URL, reputation report, and maintainer-provided archive inspection results. | This repository's initial collection | Confirmed as project activity |
+| 2026-12-05 | Gridinsoft report's recorded first-check date; the page categorises the site as Emerging Website (time zone not stated for the 07:33 timestamp). | [Gridinsoft report](https://gridinsoft.com/online-virus-scanner/url/duskmend.com) | Supported; third-party report |
+| 2026-12-11 | Initial Elarumi review of the public profile, advertised short URL, and reputation report. | This repository's initial collection | Confirmed as project activity |
+| 2026-12-11 20:36:38 UTC | Maintainer-operated, read-only archive inspection recorded in E-007. | [E-007](../evidence/REGISTER.md); [archive inspection report](../reports/ARCHIVE-INSPECTION-2026-12-11.md) | Supported; maintainer-operated, not independently reproduced |
+| 2026-12-11T22:09:11.0895169Z | Repeat maintainer-operated archive inspection using the revised report generator; results match E-007. | [E-007](../evidence/REGISTER.md); [archive inspection report](../reports/ARCHIVE-INSPECTION-2026-12-11.md) | Supported; repeat maintainer result, not independent verification |
 
 ## Update policy
 
