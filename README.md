@@ -111,9 +111,9 @@ The following table summarises the current state of the investigation. It is not
 
 | Area | Current observation | Status | Evidence / source |
 |---|---|---|---|
-| Public project identity | A public profile advertises a hand-drawn metroidvania and free Windows Early Access. | Supported | [E-001](evidence/REGISTER.md#e-001); [S-001](sources/SOURCE-REGISTER.md#source-register) |
-| Advertised download route | A shortened URL was publicly advertised. Its final destination has not been independently confirmed in this project. | Unverified | [E-002](evidence/REGISTER.md#e-002); S-001, S-004 |
-| Website reputation | A third-party report describes the domain as an Emerging Website and notes recent registration and limited reputation data. | Third-party observation | [E-004](evidence/REGISTER.md#e-004); S-002 |
+| Public project identity | A public profile advertises a hand-drawn metroidvania and free Windows Early Access. | Supported | E-001 in the [Evidence Register](evidence/REGISTER.md); [S-001](sources/SOURCE-REGISTER.md#source-register) |
+| Advertised download route | A shortened URL was publicly advertised. Its final destination has not been independently confirmed in this project. | Unverified | E-002 in the [Evidence Register](evidence/REGISTER.md); S-001, S-004 |
+| Website reputation | A third-party report describes the domain as an Emerging Website and notes recent registration and limited reputation data. | Third-party observation | E-004 in the [Evidence Register](evidence/REGISTER.md); S-002 |
 | Archive identity and readability | The maintainer recorded the original archive's SHA-256 and successfully read 146 file entries. | Maintainer-observed | [E-007](evidence/REGISTER.md#e-007) |
 | Earlier archive observations | Earlier maintainer-reported layout and archive observations remain documented with their limitations. | Historical / unverified | E-005, E-006 in the [Evidence Register](evidence/REGISTER.md) |
 | Executable identity and analysis | The executable hash matched the hash supplied by a third-party researcher; detailed analysis remains third-party reported. | Hash-matched / third-party reported | [E-008](evidence/REGISTER.md#e-008) |
